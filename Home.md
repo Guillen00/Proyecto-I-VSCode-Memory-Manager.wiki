@@ -1,5 +1,3 @@
-Welcome to the Proyecto-I-VSCode-Memory-Manager wiki!
-Proyecto-3-segundo-Semestre wiki!
 
  **_Proyecto-I-VSCode-Memory-Manager_**
 
