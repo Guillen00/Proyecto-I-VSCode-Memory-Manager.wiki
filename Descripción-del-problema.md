@@ -1,0 +1,1 @@
+Para facilitar el uso de manejo de memoria de los programadores en C++ se propone crear una extensión para el IDE Visual Studio Code, lo cual va a servir como una herramienta para facilitar el manejo de memoria, la cual debera contar con  ciertas funcionalidades como Heap Visualizer, Garbage Collector y Remote Memory. 
