@@ -1,9 +1,9 @@
 
- **_Proyecto-I-VSCode-Memory-Manager_**
+ # **_Proyecto-I-VSCode-Memory-Manager_**
 
 ***
 
-# Instituto Tecnológico de Costa Rica
+Instituto Tecnológico de Costa Rica
 
 
 Algoritmos y Estructuras de Datos 2
