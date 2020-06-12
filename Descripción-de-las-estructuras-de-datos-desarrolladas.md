@@ -10,6 +10,6 @@ Se utilizara una Lista enlazada que podra almacenar cualquier tipo de dato dado 
 
 Estructura utilizada por la lista enlazada, la cual ha sido creada con el fin de almacenar los datos de los VSpointer que se vayan creando. Esta tiene como atributos la direccion del VSPointer, el valor que valor del dato almacenado por este, el tipo de dato que almacena y su identificacion generada 
 
-*Struct Para datos de las variables que apuntan los VSpointer:
+* Struct Para datos de las variables que apuntan los VSpointer:
 
 Estructura utilizada por la lista enlazada, la cual ha sido creada con el fin de almacenar los datos de una variable en el heap, la cual tiene como atributos, la dirección de los datos, el numero de referencias asociado a el dato y el tipo de dato que es. 
